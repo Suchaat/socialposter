@@ -1,0 +1,8 @@
+<!DOCTYPE html><html lang="th" data-p="tiktok"><head><meta charset="utf-8"><title>SocialPoster</title></head>
+<body style="font-family:sans-serif;padding:40px;text-align:center">
+<p>กำลังส่งกลับไปที่ SocialPoster บนเครื่องของคุณ…</p>
+<p><a id="go" href="#">ถ้าไม่ไปเอง กดที่นี่</a></p>
+<script>
+var target='http://localhost:4321/api/auth/'+document.documentElement.dataset.p+'/callback'+location.search;
+document.getElementById('go').href=target; location.replace(target);
+</script></body></html>
